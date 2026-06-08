@@ -1,0 +1,28 @@
+{
+    "Name": "Registered Report of ERN During Three Versions of a Flanker Task",
+    "ReferencesAndLinks": [
+        "https://osf.io/qt2zh/",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.14607",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.14731"
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "https://osf.io/qt2zh/"
+        }
+    ],
+    "BIDSVersion": "1.8.0",
+    "License": "CC0",
+    "Authors": [
+        "Peter E. Clayson",
+        "Michael J. Larson"
+    ],
+    "HEDVersion": "8.1.0",
+    "GeneratedBy": [
+        {
+            "Name": "EEG-BIDS",
+            "Version": "10.5"
+        }
+    ],
+    "DatasetType": "raw",
+    "DatasetDOI": "doi:10.18112/openneuro.ds004883.v1.0.1"
+}
