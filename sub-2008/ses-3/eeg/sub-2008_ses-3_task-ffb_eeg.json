@@ -1,0 +1,35 @@
+{
+  "TaskName": "ffb",
+  "InstitutionAddress": "",
+  "InstitutionName": "University of South Florida (USF) or Brigham Young University (BYU)",
+  "InstitutionalDepartmentName": "USF: Department of Psychology; BYU: Department of Psychology, Neuroscience Center",
+  "PowerLineFrequency": 60,
+  "Manufacturer": "Electrical Geodesics, Inc.",
+  "ManufacturersModelName": "n/a",
+  "SoftwareVersions": "Net Station",
+  "DeviceSerialNumber": "n/a",
+  "HardwareFilters": {
+    "Online_Lowpass": {
+      "HalfPowerCutoff": "2000 Hz",
+      "Type": "delta-sigma sinc"
+    }
+  },
+  "CapManufacturer": "Electrical Geodesics, Inc.",
+  "CapManufacturersModelName": "HydroCel Geodesic Sensor Net 128",
+  "EEGPlacementScheme": "HydroCel Geodesic Sensor Net 128",
+  "EEGReference": "Cz",
+  "EEGGround": "COM",
+  "EEGChannelCount": 129,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 532.928,
+  "SamplingFrequency": 500,
+  "SubjectArtefactDescription": "Counterbalance order 3: ffc > ffa > ffb.",
+  "SoftwareFilters": "n/a",
+  "Description": "EEG recording metadata.",
+  "TaskDescription": "Participants completed flanker task version B, responding to the direction of a central target stimulus in congruent and incongruent arrays. More detailed task information is available at https://osf.io/qt2zh/."
+}
