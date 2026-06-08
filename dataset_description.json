@@ -23,5 +23,6 @@
             "Version": "10.5"
         }
     ],
-    "DatasetType": "raw"
+    "DatasetType": "raw",
+    "DatasetDOI": "doi:10.18112/openneuro.ds004883.v1.0.1"
 }
