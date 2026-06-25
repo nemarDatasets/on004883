@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Registered Report of ERN During Three Versions of a Flanker Task",
-  "description": "This dataset contains raw EEG recordings from a registered report study investigating the error-related negativity (ERN) across three versions of a flanker task. EEG data were acquired using EGI systems, preprocessed with EEGLAB, and organized according to BIDS standards with task-specific event coding for both stimulus-locked and response-locked analyses.",
-  "methods_description": "Raw EEG data were acquired using EGI MFF systems. Task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels using EEGLAB before conversion to BIDS format.",
+  "description": "This dataset contains raw EEG recordings from a registered report study investigating the error-related negativity (ERN) across three versions of a flanker task. Participants performed variants of the flanker task while EEG was recorded using EGI systems. The data has been processed and converted to BIDS format with task-specific events recoded for ERN analysis.",
+  "methods_description": "Raw EGI MFF files were imported with EEGLAB, task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels, and then exported to BIDS format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -45,9 +45,6 @@
     },
     {
       "term": "response monitoring"
-    },
-    {
-      "term": "cognitive control"
     }
   ],
   "related_identifiers": [
