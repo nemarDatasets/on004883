@@ -1,7 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Registered Report of ERN During Three Versions of a Flanker Task",
+  "description": "This dataset contains raw EEG recordings from a registered report study investigating the error-related negativity (ERN) across three versions of a flanker task. EEG data were acquired using EGI systems, preprocessed with EEGLAB, and organized according to BIDS standards with task-specific event coding for both stimulus-locked and response-locked analyses.",
+  "methods_description": "Raw EEG data were acquired using EGI MFF systems. Task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels using EEGLAB before conversion to BIDS format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +27,30 @@
       ]
     }
   },
-  "related_identifiers": [
+  "keywords": [
     {
-      "identifier": "10.18112/openneuro.ds004883.v1.0.1",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "term": "EEG"
     },
+    {
+      "term": "error-related negativity"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+    },
+    {
+      "term": "response monitoring"
+    },
+    {
+      "term": "cognitive control"
+    }
+  ],
+  "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on004883",
       "identifier_type": "URL",
@@ -50,15 +70,20 @@
       "identifier": "10.1111/psyp.14731",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds004883.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "0.0 KB (1 files)"
+    "136.0 GB (1036 files)"
   ],
   "formats": [
     ".csv",
@@ -67,38 +92,8 @@
     ".m",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains raw EEG recordings from a registered report study investigating the error-related negativity (ERN) across three versions of a flanker task. Participants performed variants of the flanker task while EEG was recorded using EGI systems with 128 channels. The data includes stimulus-locked and response-locked event markers relevant to ERN analysis, providing a resource for investigating error monitoring and cognitive control processes. Raw EGI MFF files were imported with EEGLAB, task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels, and then exported to BIDS format.",
-  "methods_description": "EEG data were acquired using EGI 128-channel systems and recorded in MFF format. Raw files were imported and processed using EEGLAB, with task-specific events recoded into response-locked and stimulus-locked ERN-relevant event labels before conversion to BIDS format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "error-related negativity"
-    },
-    {
-      "term": "event-related potential"
-    },
-    {
-      "term": "flanker task"
-    },
-    {
-      "term": "registered report"
-    },
-    {
-      "term": "cognitive control"
-    },
-    {
-      "term": "error monitoring"
-    },
-    {
-      "term": "response monitoring"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "7722e8b3fb51e513e75885e40068deb3d88ff05cb3f05d3ad5487b0bada71adc"
+  "source_hash": "cc61614904fdc0e174e40e57972eec22f69f81096d848c48e06eefb4a7e365ff"
 }
