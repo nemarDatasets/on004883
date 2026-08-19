@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Registered Report of ERN During Three Versions of a Flanker Task",
-  "description": "This dataset contains raw EEG recordings from a registered report study investigating the error-related negativity (ERN) across three versions of a flanker task. Participants performed variants of the flanker task while EEG was recorded using EGI systems. The data has been processed and converted to BIDS format with task-specific events recoded for ERN analysis.",
+  "description": "This dataset contains EEG recordings from a registered report investigating the error-related negativity (ERN) across three versions of a flanker task. The study examines the psychometric properties and reliability of ERN measures under different task manipulations, providing a resource for methodological research on error-monitoring ERP components.",
   "methods_description": "Raw EGI MFF files were imported with EEGLAB, task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels, and then exported to BIDS format.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -38,23 +38,18 @@
       "term": "flanker task"
     },
     {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+      "term": "event-related potentials"
     },
     {
-      "term": "response monitoring"
+      "term": "registered report"
+    },
+    {
+      "term": "error monitoring"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on004883",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004883",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -66,12 +61,17 @@
     {
       "identifier": "10.1111/psyp.14731",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.18112/openneuro.ds004883.v1.0.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004883",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
