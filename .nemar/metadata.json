@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Registered Report of ERN During Three Versions of a Flanker Task",
-  "description": "This dataset contains EEG recordings from a registered report investigating the error-related negativity (ERN) across three versions of a flanker task. The study examines the psychometric properties and reliability of ERN measures under different task manipulations, providing a resource for methodological research on error-monitoring ERP components.",
-  "methods_description": "Raw EGI MFF files were imported with EEGLAB, task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels, and then exported to BIDS format.",
+  "description": "EEG dataset from a registered report examining the error-related negativity (ERN) across three versions of the flanker task. The study evaluates experimental effects and data quality of the task variants, and the data are also used to assess the stability of performance monitoring over prolonged task performance. Recordings are provided in BIDS format with response-locked and stimulus-locked event labels.",
+  "methods_description": "Raw EGI MFF EEG files were imported with EEGLAB, task-specific events were recoded into response-locked and stimulus-locked ERN-relevant event labels, and the data were exported to BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -38,13 +38,13 @@
       "term": "flanker task"
     },
     {
-      "term": "event-related potentials"
+      "term": "performance monitoring"
     },
     {
       "term": "registered report"
     },
     {
-      "term": "error monitoring"
+      "term": "data quality"
     }
   ],
   "related_identifiers": [
@@ -80,7 +80,7 @@
     "eeg"
   ],
   "sizes": [
-    "136.0 GB (1036 files)"
+    "127 GB (1036 files)"
   ],
   "formats": [
     ".csv",
